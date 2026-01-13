@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>recursos Interactivos</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+body{
+  margin:0;
+  font-family:'Poppins',sans-serif;
+  background:#f4f6ff;
+  color:#333;
+}
+
+/* ===== HEADER ===== */
+header{
+  position:sticky;
+  top:0;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  padding:18px 50px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  box-shadow:0 8px 25px rgba(0,0,0,.08);
+  z-index:10;
+}
+header h1{font-size:18px;color:#1f3c88}
+nav a{
+  margin-left:22px;
+  text-decoration:none;
+  color:#555;
+  font-weight:500;
+}
+nav a:hover{color:#1f3c88}
+
+/* ===== BANNER (MISMO QUE INICIO) ===== */
+.banner{
+  width:75%;
+  max-width:760px;
+  margin:35px auto 80px;
+  padding:34px 28px;
+  border-radius:30px;
+  background:linear-gradient(120deg,#1f3c88,#2748a6,#1f3c88);
+  background-size:400% 400%;
+  animation:fondo 10s ease infinite;
+  color:#fff;
+  position:relative;
+  overflow:hidden;
+  text-align:center;
+}
+@keyframes fondo{
+  0%{background-position:0% 50%}
+  50%{background-position:100% 50%}
+  100%{background-position:0% 50%}
+}
+.banner::before,
+.banner::after{
+  content:"";
+  position:absolute;
+  inset:-12px;
+  background:linear-gradient(90deg,transparent,rgba(255,255,255,.55),transparent);
+  animation:filos 3.5s linear infinite;
+}
+.banner::after{animation-delay:1.75s}
+@keyframes filos{
+  from{transform:translateX(-100%)}
+  to{transform:translateX(100%)}
+}
+.banner h2{
+  position:relative;
+  z-index:1;
+  font-size:32px;
+  letter-spacing:2px;
+  animation:texto 3s ease-in-out infinite alternate;
+}
+@keyframes texto{
+  from{letter-spacing:1px}
+  to{letter-spacing:4px}
+}
+
+/* ===== INTRO ===== */
+.intro{
+  max-width:900px;
+  margin:0 auto 100px;
+  text-align:center;
+  font-size:18px;
+  line-height:1.9;
+  color:#444;
+}
+
+/* ===== ZONA DE JUEGOS ===== */
+.juegos{
+  max-width:1200px;
+  margin:0 auto 140px;
+  padding:0 40px;
+  display:grid;
+  grid-template-columns:1fr;
+  gap:120px;
+}
+
+/* tarjetas curvas grandes */
+.juego{
+  background:#fff;
+  border-radius:50px;
+  padding:50px 40px;
+  box-shadow:0 30px 55px rgba(31,60,136,.18);
+}
+
+.juego h3{
+  text-align:center;
+  font-size:26px;
+  color:#1f3c88;
+  margin-bottom:35px;
+}
+
+/* iframe responsive */
+.juego iframe{
+  width:100%;
+  height:650px;
+  border:none;
+  border-radius:30px;
+}
+
+/* ===== FOOTER ===== */
+footer{
+  background:#1f3c88;
+  color:#fff;
+  text-align:center;
+  padding:35px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>Redes Sociales Seguras</h1>
+  <nav>
+    <a href="inicio.html">Inicio</a>
+    <a href="ciberacoso.html">Ciberacoso</a>
+    <a href="riesgos.html">Riesgos</a>
+    <a href="consejos.html">Consejos</a>
+    <a href="recursos.html">Recursos</a>
+  </nav>
+</header>
+
+<section class="banner">
+  <h2>RECURSOS INTERACTIVOS</h2>
+</section>
+
+<div class="intro">
+  En esta sección se presentan actividades interactivas diseñadas para reforzar
+  el aprendizaje sobre los peligros y buenas prácticas en el uso de las redes
+  sociales. A través de juegos educativos, los estudiantes pueden evaluar sus
+  conocimientos, reflexionar sobre situaciones reales y fortalecer el uso
+  responsable de las plataformas digitales.
+</div>
+
+<section class="juegos">
+
+  <div class="juego">
+    <h3>Navega seguro en redes sociales</h3>
+    <iframe allow="fullscreen; autoplay; allow-top-navigation-by-user-activation"
+      allowfullscreen
+      src="https://es.educaplay.com/juego/27332543-navega_seguro_en_redes.html">
+    </iframe>
+  </div>
+
+  <div class="juego">
+    <h3>Riesgos y seguridad en redes sociales</h3>
+    <iframe allow="fullscreen; autoplay; allow-top-navigation-by-user-activation"
+      allowfullscreen
+      src="https://es.educaplay.com/juego/27332532-riesgos_y_seguridad_en_redes_sociales.html">
+    </iframe>
+  </div>
+
+  <div class="juego">
+    <h3>Emparejar conceptos de seguridad</h3>
+    <iframe allow="fullscreen; autoplay; allow-top-navigation-by-user-activation"
+      allowfullscreen
+      src="https://es.educaplay.com/juego/27332501-emparejar_seguridad_en_redes_sociales.html">
+    </iframe>
+  </div>
+
+  <div class="juego">
+    <h3>Buscador de palabras: peligros y seguridad</h3>
+    <iframe allow="fullscreen; autoplay; allow-top-navigation-by-user-activation"
+      allowfullscreen
+      src="https://es.educaplay.com/juego/27332489-buscador_de_palabras_peligros_y_seguridad_en_redes.html">
+    </iframe>
+  </div>
+
+  <div class="juego">
+    <h3>Peligros y buenas prácticas en redes</h3>
+    <iframe allow="fullscreen; autoplay; allow-top-navigation-by-user-activation"
+      allowfullscreen
+      src="https://es.educaplay.com/juego/27332446-peligros_y_buenas_practicas_en_redes.html">
+    </iframe>
+  </div>
+
+</section>
+
+<footer>
+Proyecto Educativo · Seguridad en Redes Sociales · 2025 – 2026
+</footer>
+
+</body>
+</html>

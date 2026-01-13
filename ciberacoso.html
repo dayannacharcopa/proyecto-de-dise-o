@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Ciberacoso</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+body{
+  margin:0;
+  font-family:'Poppins',sans-serif;
+  background:#f6f7ff;
+  color:#333;
+}
+
+/* HEADER */
+header{
+  position:sticky;
+  top:0;
+  background:rgba(255,255,255,.9);
+  backdrop-filter:blur(10px);
+  padding:18px 50px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  box-shadow:0 8px 25px rgba(0,0,0,.08);
+  z-index:10;
+}
+header h1{font-size:18px;color:#1f3c88}
+nav a{
+  margin-left:22px;
+  text-decoration:none;
+  color:#555;
+  font-weight:500;
+}
+nav a:hover{color:#1f3c88}
+
+/* BANNER */
+.banner{
+  width:78%;
+  max-width:780px;
+  margin:30px auto 90px;
+  padding:32px 28px;
+  border-radius:26px;
+  background:linear-gradient(120deg,#1f3c88,#2748a6,#1f3c88);
+  background-size:400% 400%;
+  animation:fondo 10s ease infinite;
+  color:#fff;
+  text-align:center;
+  position:relative;
+  overflow:hidden;
+}
+@keyframes fondo{
+  0%{background-position:0% 50%}
+  50%{background-position:100% 50%}
+  100%{background-position:0% 50%}
+}
+.banner::before,
+.banner::after{
+  content:"";
+  position:absolute;
+  inset:-10px;
+  background:linear-gradient(90deg,transparent,rgba(255,255,255,.6),transparent);
+  animation:filos 3s linear infinite;
+}
+.banner::after{animation-delay:1.5s}
+@keyframes filos{
+  from{transform:translateX(-100%)}
+  to{transform:translateX(100%)}
+}
+.banner h2{
+  position:relative;
+  z-index:1;
+  font-size:34px;
+  animation:texto 3s ease-in-out infinite alternate;
+}
+@keyframes texto{
+  from{letter-spacing:1px}
+  to{letter-spacing:4px}
+}
+
+/* CUERPO */
+.cuerpo{
+  width:90%;
+  max-width:1100px;
+  margin:0 auto 120px;
+}
+.intro{
+  max-width:850px;
+  margin:0 auto 80px;
+  font-size:17px;
+  line-height:1.9;
+}
+.bloque{
+  background:#fff;
+  padding:50px 60px;
+  border-radius:30px;
+  margin-bottom:80px;
+  box-shadow:0 25px 45px rgba(0,0,0,.1);
+}
+.bloque h3{
+  color:#1f3c88;
+  font-size:30px;
+  margin-bottom:25px;
+}
+.bloque p{
+  font-size:16px;
+  line-height:1.9;
+  color:#444;
+  margin-bottom:22px;
+}
+
+/* MEDIA */
+.media{
+  display:grid;
+  grid-template-columns:1.2fr .8fr;
+  gap:50px;
+  align-items:center;
+}
+.media img{
+  width:100%;
+  border-radius:26px;
+  box-shadow:0 25px 45px rgba(0,0,0,.18);
+}
+
+/* TARJETA YOUTUBE */
+.youtube-card{
+  position:relative;
+  display:block;
+  border-radius:26px;
+  overflow:hidden;
+  box-shadow:0 25px 45px rgba(0,0,0,.18);
+  transition:transform .4s ease, box-shadow .4s ease;
+}
+.youtube-card img{
+  width:100%;
+  display:block;
+}
+.youtube-card:hover{
+  transform:scale(1.03);
+  box-shadow:0 35px 65px rgba(0,0,0,.28);
+}
+.youtube-overlay{
+  position:absolute;
+  inset:0;
+  background:linear-gradient(
+    to top,
+    rgba(0,0,0,.7),
+    rgba(0,0,0,.25),
+    rgba(0,0,0,.1)
+  );
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  color:#fff;
+  text-align:center;
+  opacity:0;
+  transition:opacity .35s ease;
+}
+.youtube-card:hover .youtube-overlay{
+  opacity:1;
+}
+.play-btn{
+  width:90px;
+  height:90px;
+  border-radius:50%;
+  background:#ff0000;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  font-size:38px;
+  margin-bottom:18px;
+  box-shadow:0 15px 30px rgba(0,0,0,.4);
+}
+.youtube-overlay span{
+  font-size:16px;
+  letter-spacing:.5px;
+}
+
+/* FOOTER */
+footer{
+  background:#1f3c88;
+  color:#fff;
+  text-align:center;
+  padding:35px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>Redes Sociales Seguras</h1>
+  <nav>
+    <a href="inicio.html">Inicio</a>
+    <a href="ciberacoso.html">Ciberacoso</a>
+    <a href="riesgos.html">Riesgos</a>
+    <a href="consejos.html">Consejos</a>
+    <a href="recursos.html">Recursos</a>
+  </nav>
+</header>
+
+<section class="banner">
+  <h2>El ciberacoso en las redes sociales</h2>
+</section>
+
+<section class="cuerpo">
+
+  <div class="intro">
+    El ciberacoso se ha convertido en uno de los principales problemas que enfrentan los adolescentes en el entorno digital. A diferencia del acoso tradicional, este tipo de violencia no se limita a un espacio físico ni a un horario específico, sino que puede ocurrir en cualquier momento y lugar a través de redes sociales, aplicaciones de mensajería, videojuegos en línea y plataformas digitales.
+  </div>
+
+  <div class="bloque">
+    <h3>¿Qué es el ciberacoso y cómo se manifiesta?</h3>
+    <p>
+      El ciberacoso es una forma de agresión que utiliza medios digitales para intimidar,
+      humillar o dañar a una persona de manera repetitiva.
+    </p>
+    <p>
+      Muchas víctimas no denuncian por miedo o vergüenza, lo que prolonga el daño emocional
+      y psicológico.
+    </p>
+  </div>
+
+  <div class="bloque media">
+    <div>
+      <h3>Consecuencias del ciberacoso</h3>
+      <p>
+        Puede generar ansiedad, depresión, aislamiento social y bajo rendimiento académico.
+      </p>
+      <p>
+        No es una broma: es un problema serio que requiere atención inmediata.
+      </p>
+    </div>
+    <img src="Gemini_Generated_Image_gfnampgfnampgfna.png" alt="Ciberacoso">
+  </div>
+
+  <div class="bloque media">
+    <a href="https://youtu.be/ds2PfKRg2TE" target="_blank" class="youtube-card">
+      <img src="https://img.youtube.com/vi/ds2PfKRg2TE/hqdefault.jpg" alt="Video sobre ciberacoso">
+      <div class="youtube-overlay">
+        <div class="play-btn">▶</div>
+        <span>Ver video completo en YouTube</span>
+      </div>
+    </a>
+    <div>
+      <h3>Prevención y actuación</h3>
+      <p>
+        Es clave fomentar el respeto, configurar la privacidad y denunciar conductas abusivas.
+      </p>
+      <p>
+        Buscar apoyo y guardar evidencias ayuda a frenar el ciberacoso.
+      </p>
+    </div>
+  </div>
+
+</section>
+
+<footer>
+Proyecto Educativo · Seguridad en Redes Sociales · 2025 – 2026
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Bienvenida</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+<style>
+body{
+  margin:0;height:100vh;
+  font-family:'Poppins',sans-serif;
+  background:linear-gradient(135deg,#f6c1dc,#c9c7ff);
+  display:flex;align-items:center;justify-content:center;
+}
+.card{
+  background:#fff;
+  width:420px;
+  padding:50px 40px;
+  border-radius:30px;
+  text-align:center;
+  box-shadow:0 30px 60px rgba(0,0,0,.2);
+}
+h1{color:#6a6fdc;font-weight:500}
+p{color:#666;font-size:15px}
+input{
+  width:100%;
+  padding:14px;
+  margin-top:25px;
+  border-radius:20px;
+  border:none;
+  background:#f2f3ff;
+  text-align:center;
+}
+button{
+  margin-top:30px;
+  padding:14px 40px;
+  border:none;
+  border-radius:25px;
+  background:linear-gradient(120deg,#ff9a9e,#a18cd1);
+  color:#fff;
+  font-weight:600;
+  cursor:pointer;
+}
+.small{margin-top:20px;color:#a18cd1}
+</style>
+</head>
+<body>
+
+<div class="card" id="p1">
+  <h1>Bienvenida 💜</h1>
+  <p>Este espacio fue creado para cuidarte y orientarte en el uso seguro de las redes sociales.</p>
+  <input id="nombre" placeholder="Escribe tu nombre">
+  <button onclick="entrar()">Entrar</button>
+</div>
+
+<div class="card" id="p2" style="display:none">
+  <h1 id="saludo"></h1>
+  <p>Recuerda: protegerte en Internet también es quererte.</p>
+  <p class="small">Ingresando en <span id="c">6</span> segundos…</p>
+</div>
+
+<script>
+function entrar(){
+  const n=document.getElementById('nombre').value.trim();
+  if(!n)return;
+  localStorage.setItem("nombreUsuario",n);
+  document.getElementById('saludo').innerText="Bienvenida, "+n;
+  p1.style.display="none"; p2.style.display="block";
+  let t=6;
+  const i=setInterval(()=>{
+    t--; c.innerText=t;
+    if(t===0){clearInterval(i);location.href="inicio.html";}
+  },1000);
+}
+document.addEventListener("keydown",e=>{if(e.key==="Enter")entrar()});
+</script>
+</body>
+</html>

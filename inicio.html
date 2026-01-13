@@ -1,0 +1,178 @@
+<!-- =========================
+INDEX.HTML (Pantalla de bienvenida)
+Tema: Peligros en Redes Sociales
+Estilo: Femenino, simple, amigable
+========================= -->
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Inicio – Redes Sociales Seguras</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+<style>
+body{
+  margin:0;
+  font-family:'Poppins',sans-serif;
+  background:#f6f7ff;
+  color:#333;
+}
+header{
+  position:sticky;
+  top:0;
+  background:rgba(255,255,255,.9);
+  backdrop-filter:blur(10px);
+  padding:18px 50px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  box-shadow:0 8px 25px rgba(0,0,0,.08);
+  z-index:10;
+}
+header h1{font-size:18px;color:#7b7fe8}
+nav a{
+  margin-left:22px;
+  text-decoration:none;
+  color:#555;
+  font-weight:500;
+}
+nav a:hover{color:#7b7fe8}
+
+/* ===== BANNER CREATIVO ===== */
+.banner{
+  width:78%;
+  max-width:780px;
+  margin:30px auto 100px;
+  padding:32px 28px;
+  border-radius:26px;
+  background:linear-gradient(120deg,#1f3c88,#2748a6,#1f3c88);
+  background-size:400% 400%;
+  animation:fondo 10s ease infinite;
+  color:#fff;
+  position:relative;
+  overflow:hidden;
+  text-align:center;
+}
+}
+@keyframes fondo{
+  0%{background-position:0% 50%}
+  50%{background-position:100% 50%}
+  100%{background-position:0% 50%}
+}
+.banner::before,.banner::after{
+  content:"";
+  position:absolute;
+  inset:-10px;
+  border-radius:30px;
+  background:linear-gradient(90deg,transparent,rgba(255,255,255,.6),transparent);
+  animation:filos 3s linear infinite;
+}
+.banner::after{animation-delay:1.5s}
+@keyframes filos{from{transform:translateX(-100%)}to{transform:translateX(100%)}}
+.banner h2{
+  position:relative;
+  font-size:34px;
+  font-weight:500;
+  z-index:1;
+  animation:texto 3s ease-in-out infinite alternate;
+}
+@keyframes texto{from{letter-spacing:1px}to{letter-spacing:4px}}
+
+/* ===== IMAGEN ===== */
+.img-box{
+  width:90%;
+  max-width:850px;
+  margin:0 auto 80px;
+  border-radius:30px;
+  overflow:hidden;
+  box-shadow:0 25px 50px rgba(0,0,0,.15);
+}
+.img-box img{
+  width:100%;
+  height:auto;
+  display:block;
+  object-fit:cover;
+}
+
+/* ===== ESCALERA ===== */
+.escalera{
+  position:relative;
+  padding:80px 0 120px;
+}
+.bloque{
+  width:38%;
+  background:#fff;
+  padding:35px 40px;
+  border-radius:26px;
+  box-shadow:0 20px 40px rgba(0,0,0,.1);
+}
+.b1{margin-left:8%}
+.b2{margin:120px auto 0}
+.b3{margin:120px 8% 0 auto}
+
+.bloque h3{color:#7b7fe8;font-size:26px}
+.bloque p{font-size:16px;line-height:1.8;color:#555}
+
+footer{
+  background:#7b7fe8;
+  color:#fff;
+  text-align:center;
+  padding:35px;
+}
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Redes Sociales Seguras</h1>
+  <nav>
+    <a href="inicio.html">Inicio</a>
+    <a href="ciberacoso.html">Ciberacoso</a>
+    <a href="riesgos.html">Riesgos</a>
+    <a href="consejos.html">Consejos</a>
+    <a href="recursos.html">Recursos</a>
+  </nav>
+</header>
+
+<section class="banner">
+  <h2>Los peligros que existen en las redes sociales</h2>
+</section>
+
+
+
+<section class="escalera" style="position:relative">
+
+  <!-- BLOQUE 1 -->
+  <div class="bloque b1" style="position:relative">
+    <h3>Las redes sociales en la vida diaria</h3>
+    <p>
+      Hoy en día las redes sociales forman parte fundamental de la vida de los adolescentes. A través de ellas nos comunicamos, compartimos momentos, realizamos tareas escolares y accedemos a información de todo tipo. Sin embargo, muchas veces utilizamos estas plataformas sin pensar en las consecuencias que pueden traer si no se usan de manera responsable. Publicar información personal, fotos o datos privados sin precaución puede exponernos a situaciones de riesgo que afectan nuestra seguridad y bienestar.
+    </p>
+  </div>
+  <img src="Gemini_Generated_Image_fgctwsfgctwsfgct.png" alt="Imagen lateral" style="position:absolute;top:40px;right:6%;width:240px;border-radius:22px;box-shadow:0 20px 40px rgba(0,0,0,.15)">
+
+  <!-- BLOQUE 2 -->
+  <div class="bloque b2" style="position:relative">
+    <h3>Riesgos ocultos en el mundo digital</h3>
+    <p>
+      Detrás de una pantalla pueden existir personas con malas intenciones, perfiles falsos, estafas digitales y contenidos dañinos. El ciberacoso, el robo de información y la manipulación emocional son problemas reales que afectan a miles de jóvenes. Muchas veces estos riesgos no se notan de inmediato, pero pueden causar consecuencias graves como ansiedad, pérdida de confianza o problemas académicos y familiares.
+    </p>
+  </div>
+
+  <!-- BLOQUE 3 -->
+  <div class="bloque b3" style="position:relative">
+    <h3>La importancia de la educación digital</h3>
+    <p>
+      Aprender a usar las redes sociales de forma segura es tan importante como cuidarnos en la vida real. La educación digital nos permite reconocer peligros, proteger nuestra información personal y tomar decisiones responsables en Internet. Este proyecto busca crear conciencia y brindar herramientas claras para que los adolescentes puedan disfrutar de las redes sociales sin ponerse en riesgo, promoviendo un uso consciente, respetuoso y seguro del entorno digital.
+    </p>
+  </div>
+  <img src="Gemini_Generated_Image_8lus5r8lus5r8lus.png" alt="Imagen lateral" style="position:absolute;bottom:40px;left:6%;width:240px;border-radius:22px;box-shadow:0 20px 40px rgba(0,0,0,.15)">
+
+</section>
+
+<footer>
+Proyecto Educativo · Seguridad en Redes Sociales · 2025 – 2026
+</footer>
+
+</body>
+</html>
